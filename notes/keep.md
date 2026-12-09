@@ -10,7 +10,8 @@
 
 ## 블로그
 3. /blog/ → 글 6편이 이 순서로 나온다: The Great Icelandic Baking Show, Desserts with Benefits, Bread and Circuses, The Joy of (Baking) Soda, The Greatest Thing Since Sliced Bread, Tracking Wild Yeast [HTTP]
-4. 태그는 8개다: baking, dessert, fermentation, fire, grain, sandwich, soda, yeast. 태그를 누르면 /blog/tags/<태그>/ 로 가고 그 태그의 글만 남는다 [HTTP]
+4. 태그는 8개다: baking, dessert, fermentation, fire, grain, sandwich, soda, yeast. 태그 링크는 끝에 /가 없는 /blog/tags/<태그> 이고(원본의 특이점), 301로 /blog/tags/<태그>/ 가 된 뒤 그 태그의 글만 남는다 [HTTP · 테스트]
+   - 태그별 글 수: baking 1 · dessert 1 · fermentation 2 · fire 1 · grain 2 · sandwich 1 · soda 1 · yeast 3
    - yeast → Tracking Wild Yeast, Bread and Circuses, The Joy of (Baking) Soda (3편)
    - soda → The Joy of (Baking) Soda (1편)
 5. 없는 태그(/blog/tags/zzz/) → 안내 메시지와 함께 302로 /blog/ 로 돌아간다 [HTTP]
@@ -25,16 +26,16 @@
 10. /locations/ → 매장 6곳 목록: Akranes, Hof, Höfn, Reykjavik, Selfoss, Vik. 목록에는 영업시간이 없다 [HTTP]
 11. 매장 상세에 "This location is currently open"(또는 닫힘) 문구와 요일별 영업시간이 나온다. 예: /locations/london/ 의 MON : 6 a.m. - 8 p.m., FRI : Closed [HTTP]
     - 영업 상태는 서버의 현재 시각(시간대 없음)과 요일로 정해진다 → 테스트에서 시각을 고정해야 한다
-12. [원본의 특이점 — 지금 동작이라 지킨다] /locations/london/ 으로 가면 제목이 "Vik"인 페이지가 나온다(주소와 제목이 어긋난 예제 데이터) [HTTP]
+12. [원본의 특이점 — 지금 동작이라 지킨다] 매장 주소(slug)와 제목이 어긋난 예제 데이터다 [HTTP · 테스트]: /locations/akranes/ = Akranes, /hofn/ = Höfn, /london/ = **Vik**, /new-york/ = **Hof**, /reykjavik/ = Reykjavik, /wellington/ = **Selfoss**
 13. 매장 상세에 지도가 나온다(Google Maps API 키로) → (지도 자체는 외부 서비스라 테스트 대상 아님, 키가 템플릿에 들어가는지만)
 
 ## 검색
 14. /search/?q=bread → 6건이 나온다(예: Bread Bagel, Bread Black bread …) → (6건의 전체 제목은 테스트 만들 때 원본에서 뽑는다) [HTTP]
 15. /search/?q= (검색어 없음) → "You didn't search for anything!" [HTTP]
-16. 쪽당 10건이다 → (코드 근거 search/views.py:48)
+16. 쪽당 10건이다(search/views.py:48). 예제 데이터에는 10건을 넘는 검색어가 없다(가장 많은 cake가 8건). 그래서 10건 쪽 나누기 자체는 시험하지 못하고, 「잘못된 page 값은 마지막 쪽이 된다」만 테스트로 지킨다 [테스트]
 
 ## 문의
-17. /contact-us/ 에서 제목 · 이름 · 이메일 · 목적 · 본문을 채워 보내면 같은 주소에서 "Thanks! We've received your message and will get back to you shortly." 가 뜬다 [화면]
+17. /contact-us/ 에서 제목 · 이름 · 이메일 · 목적(Comment · Question · Feedback) · 본문을 채워 보내면 같은 주소에서 "Thanks! We've received your message and will get back to you shortly." 가 뜬다. 제출 기록 1건이 저장되고 메일 1통이 나간다 [화면 · 테스트]
 
 ## 기타 화면
 18. /gallery/ → 그림 11개와 설명 "Some of our best-baked images, from around the world." [화면/HTTP]
@@ -48,8 +49,7 @@
 24. 세 응답의 항목 이름(키)이 그대로다 → (키 목록은 테스트 만들 때 원본에서 뽑는다)
 
 ## 데이터
-25. DB의 페이지 30개와 이미지 37개가 올린 뒤에도 그대로다 (실제 DB 백업: ..\bakerydemodb.before)
+25. DB의 이미지 37개와 페이지가 올린 뒤에도 그대로다. 페이지는 API 기준 30개이고 DB에는 루트 1개가 더해져 31개다 [테스트] (실제 DB 백업: ..\bakerydemodb.before)
 
-## 아직 원본에서 안 뽑은 값 (테스트 만들기 전에 채울 것)
-- 3·6·9·14·24번의 세부 값(저자, 원산지/종류, 검색 6건 제목, API 키 목록)
-- 목적(purpose) 선택지와 문의 제출 뒤 DB에 남는 기록
+## 세부 값은 어디에 있나
+3 · 6 · 9 · 14 · 24번의 세부 값(저자, 빵 원산지·종류, 검색 6건 제목, API 키 목록)은 원본이 실제로 낸 출력으로 `tests/expected/*.json`에 있다. 테스트가 그것과 비교한다.

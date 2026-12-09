@@ -1,0 +1,110 @@
+{
+  "/locations/akranes/": {
+    "hours": [
+      "MON: 9 a.m. - 6 p.m.",
+      "TUES: 9 a.m. - 8 p.m.",
+      "WED: 6 a.m. - 6 p.m.",
+      "THUR: 9 a.m. - 10 p.m.",
+      "FRI: 9 a.m. - 6 p.m.",
+      "SAT: 9 a.m. - 1 p.m.",
+      "SUN: Closed"
+    ],
+    "open_status_at": {
+      "fri_12:00": "This location is currently open",
+      "mon_12:00": "This location is currently open",
+      "sat_23:30": "Sorry, this location is currently closed",
+      "sun_10:00": "Sorry, this location is currently closed",
+      "wed_06:30": "This location is currently open"
+    }
+  },
+  "/locations/hofn/": {
+    "hours": [
+      "MON: 9 a.m. - 6 p.m.",
+      "TUES: 9 a.m. - 8 p.m.",
+      "WED: 6 a.m. - 6 p.m.",
+      "THUR: 9 a.m. - 10 p.m.",
+      "FRI: 9 a.m. - 6 p.m.",
+      "SAT: 9 a.m. - 1 p.m.",
+      "SUN: Closed"
+    ],
+    "open_status_at": {
+      "fri_12:00": "This location is currently open",
+      "mon_12:00": "This location is currently open",
+      "sat_23:30": "Sorry, this location is currently closed",
+      "sun_10:00": "Sorry, this location is currently closed",
+      "wed_06:30": "This location is currently open"
+    }
+  },
+  "/locations/london/": {
+    "hours": [
+      "MON: 6 a.m. - 8 p.m.",
+      "TUES: 5 a.m. - 9 p.m.",
+      "WED: 8 a.m. - 6 p.m.",
+      "THUR: 7 a.m. - 7 p.m.",
+      "FRI: Closed",
+      "SAT: 7 a.m. - 7 p.m.",
+      "SUN: 9 a.m. - noon"
+    ],
+    "open_status_at": {
+      "fri_12:00": "Sorry, this location is currently closed",
+      "mon_12:00": "This location is currently open",
+      "sat_23:30": "Sorry, this location is currently closed",
+      "sun_10:00": "This location is currently open",
+      "wed_06:30": "Sorry, this location is currently closed"
+    }
+  },
+  "/locations/new-york/": {
+    "hours": [
+      "MON: 8 a.m. - 6 p.m.",
+      "TUES: 8 a.m. - 8 p.m.",
+      "WED: 8 a.m. - 8 p.m.",
+      "THUR: 8 a.m. - 5 p.m.",
+      "FRI: 8 a.m. - 5 p.m.",
+      "SAT: Closed",
+      "SUN: Closed"
+    ],
+    "open_status_at": {
+      "fri_12:00": "This location is currently open",
+      "mon_12:00": "This location is currently open",
+      "sat_23:30": "Sorry, this location is currently closed",
+      "sun_10:00": "Sorry, this location is currently closed",
+      "wed_06:30": "Sorry, this location is currently closed"
+    }
+  },
+  "/locations/reykjavik/": {
+    "hours": [
+      "MON: 9 a.m. - 6 p.m.",
+      "TUES: 9 a.m. - 8 p.m.",
+      "WED: 6 a.m. - 6 p.m.",
+      "THUR: 9 a.m. - 10 p.m.",
+      "FRI: 9 a.m. - 6 p.m.",
+      "SAT: 9 a.m. - 1 p.m.",
+      "SUN: Closed"
+    ],
+    "open_status_at": {
+      "fri_12:00": "This location is currently open",
+      "mon_12:00": "This location is currently open",
+      "sat_23:30": "Sorry, this location is currently closed",
+      "sun_10:00": "Sorry, this location is currently closed",
+      "wed_06:30": "This location is currently open"
+    }
+  },
+  "/locations/wellington/": {
+    "hours": [
+      "MON: 8 a.m. - 6 p.m.",
+      "TUES: Closed",
+      "WED: 9 a.m. - 6 p.m.",
+      "THUR: 9 a.m. - 6 p.m.",
+      "FRI: 9 a.m. - 6 p.m.",
+      "SAT: 7 a.m. - 1 p.m.",
+      "SUN: Closed"
+    ],
+    "open_status_at": {
+      "fri_12:00": "This location is currently open",
+      "mon_12:00": "This location is currently open",
+      "sat_23:30": "Sorry, this location is currently closed",
+      "sun_10:00": "Sorry, this location is currently closed",
+      "wed_06:30": "Sorry, this location is currently closed"
+    }
+  }
+}

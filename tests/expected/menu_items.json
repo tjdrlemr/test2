@@ -1,0 +1,30 @@
+{
+  "has_search_box": true,
+  "home_h1": "Welcome to the Wagtail Bakery!",
+  "menu": [
+    [
+      "Breads",
+      "/breads/"
+    ],
+    [
+      "Locations",
+      "/locations/"
+    ],
+    [
+      "Blog",
+      "/blog/"
+    ],
+    [
+      "Gallery",
+      "/gallery/"
+    ],
+    [
+      "Contact Us",
+      "/contact-us/"
+    ],
+    [
+      "About",
+      "/about/"
+    ]
+  ]
+}

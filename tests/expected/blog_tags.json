@@ -1,0 +1,146 @@
+{
+  "per_tag": {
+    "baking": {
+      "redirect_chain": [
+        [
+          "/blog/tags/baking/",
+          301
+        ]
+      ],
+      "status": 200,
+      "titles": [
+        "The Greatest Thing Since Sliced Bread"
+      ],
+      "viewing": "baking"
+    },
+    "dessert": {
+      "redirect_chain": [
+        [
+          "/blog/tags/dessert/",
+          301
+        ]
+      ],
+      "status": 200,
+      "titles": [
+        "Desserts with Benefits"
+      ],
+      "viewing": "dessert"
+    },
+    "fermentation": {
+      "redirect_chain": [
+        [
+          "/blog/tags/fermentation/",
+          301
+        ]
+      ],
+      "status": 200,
+      "titles": [
+        "Tracking Wild Yeast",
+        "The Great Icelandic Baking Show"
+      ],
+      "viewing": "fermentation"
+    },
+    "fire": {
+      "redirect_chain": [
+        [
+          "/blog/tags/fire/",
+          301
+        ]
+      ],
+      "status": 200,
+      "titles": [
+        "Bread and Circuses"
+      ],
+      "viewing": "fire"
+    },
+    "grain": {
+      "redirect_chain": [
+        [
+          "/blog/tags/grain/",
+          301
+        ]
+      ],
+      "status": 200,
+      "titles": [
+        "The Great Icelandic Baking Show",
+        "The Joy of (Baking) Soda"
+      ],
+      "viewing": "grain"
+    },
+    "sandwich": {
+      "redirect_chain": [
+        [
+          "/blog/tags/sandwich/",
+          301
+        ]
+      ],
+      "status": 200,
+      "titles": [
+        "The Greatest Thing Since Sliced Bread"
+      ],
+      "viewing": "sandwich"
+    },
+    "soda": {
+      "redirect_chain": [
+        [
+          "/blog/tags/soda/",
+          301
+        ]
+      ],
+      "status": 200,
+      "titles": [
+        "The Joy of (Baking) Soda"
+      ],
+      "viewing": "soda"
+    },
+    "yeast": {
+      "redirect_chain": [
+        [
+          "/blog/tags/yeast/",
+          301
+        ]
+      ],
+      "status": 200,
+      "titles": [
+        "Tracking Wild Yeast",
+        "Bread and Circuses",
+        "The Joy of (Baking) Soda"
+      ],
+      "viewing": "yeast"
+    }
+  },
+  "tags": [
+    [
+      "baking",
+      "/blog/tags/baking"
+    ],
+    [
+      "dessert",
+      "/blog/tags/dessert"
+    ],
+    [
+      "fermentation",
+      "/blog/tags/fermentation"
+    ],
+    [
+      "fire",
+      "/blog/tags/fire"
+    ],
+    [
+      "grain",
+      "/blog/tags/grain"
+    ],
+    [
+      "sandwich",
+      "/blog/tags/sandwich"
+    ],
+    [
+      "soda",
+      "/blog/tags/soda"
+    ],
+    [
+      "yeast",
+      "/blog/tags/yeast"
+    ]
+  ]
+}

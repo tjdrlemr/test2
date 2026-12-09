@@ -58,6 +58,8 @@
     "deny": [
       "Edit(tests/expected/**)",
       "Write(tests/expected/**)",
+      "Edit(tests/make_expected.py)",
+      "Write(tests/make_expected.py)",
       "Edit(.venv/**)",
       "Write(.venv/**)",
       "Edit(bakerydemodb)",

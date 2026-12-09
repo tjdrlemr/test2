@@ -1,0 +1,6 @@
+{
+  "aria_label": "Mobile menu",
+  "button": true,
+  "nav_present": true,
+  "target": "#main-navigation"
+}

@@ -25,11 +25,15 @@
 
 원본의 버그나 특이점(12번)은 지킨다. 새 판이 다르게 내면 멈추고 사람이 정한다(`notes/decisions.md`).
 
+## 일부러 깨 보기 결과 (기준점, 2026-12-09)
+앱 임시 복사본에 버그를 하나씩 넣고 테스트를 돌렸다. **22개 모두 FAIL**(잡았다): 메뉴 글자·☰ class·블로그 순서·태그 필터·없는 태그 이동·저자·빵 순서·쪽 크기·원산지·매장 순서·영업 상태 반전·휴무 표시·지도·검색 빵 누락·빈 검색 문구·검색 쪽 크기·문의 감사 문구·갤러리·sitemap·API 3종.
+뮤테이션으로 확인하지 못한 줄: keep 12(원본 특이점)·19(About)·25(데이터 수)는 앱 코드가 아니라 예제 데이터에 달려 있다. 기대값과 직접 비교하는 테스트가 지킨다.
+
 ## 완료 기준 (내가 돌릴 명령과 기대하는 결과)
 | 확인 | 명령(명령 창, modernize\bakerydemo) | 기대 |
 |---|---|---|
-| 기준점 | `.\.venv\Scripts\python.exe manage.py test` | 모두 통과, 테스트 수 N (이 값을 기준점 커밋 때 여기 적는다: ___) |
-| 올린 판 | `.\.venv312\Scripts\python.exe manage.py test` | 모두 통과, 테스트 수 ≥ N, 건너뛴 것 0 |
+| 기준점 | `.\.venv\Scripts\python.exe manage.py test` | 모두 통과, **테스트 24개**(2026-12-09 기준점, 약 15초) |
+| 올린 판 | `.\.venv312\Scripts\python.exe manage.py test` | 모두 통과, 테스트 수 ≥ 24, 건너뛴 것 0 |
 | 점검 | `.\.venv312\Scripts\python.exe manage.py check` | 오류 0 |
 | 마이그레이션 | `.\.venv312\Scripts\python.exe manage.py makemigrations --check --dry-run` | 빠진 것 없음 |
 | 데이터 | 올리기 전후 페이지 · 이미지 수 | 30 · 37 그대로 |

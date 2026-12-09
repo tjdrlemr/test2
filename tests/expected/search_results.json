@@ -1,0 +1,260 @@
+{
+  "(empty)": {
+    "items": [],
+    "no_results": false,
+    "nothing_searched": true,
+    "status": 200
+  },
+  "a": {
+    "items": [
+      {
+        "href": "/blog/wild-yeast/",
+        "kind": "Blog post:",
+        "title": "Tracking Wild Yeast"
+      },
+      {
+        "href": "/blog/bread-circuses/",
+        "kind": "Blog post:",
+        "title": "Bread and Circuses"
+      },
+      {
+        "href": "/blog/icelandic-baking/",
+        "kind": "Blog post:",
+        "title": "The Great Icelandic Baking Show"
+      },
+      {
+        "href": "/blog/sliced-bread/",
+        "kind": "Blog post:",
+        "title": "The Greatest Thing Since Sliced Bread"
+      },
+      {
+        "href": "/blog/desserts-benefits/",
+        "kind": "Blog post:",
+        "title": "Desserts with Benefits"
+      }
+    ],
+    "no_results": false,
+    "nothing_searched": false,
+    "status": 200
+  },
+  "baking": {
+    "items": [
+      {
+        "href": "/breads/bammy/",
+        "kind": "Bread",
+        "title": "Bammy"
+      },
+      {
+        "href": "/blog/wild-yeast/",
+        "kind": "Blog post:",
+        "title": "Tracking Wild Yeast"
+      },
+      {
+        "href": "/blog/bread-circuses/",
+        "kind": "Blog post:",
+        "title": "Bread and Circuses"
+      },
+      {
+        "href": "/blog/icelandic-baking/",
+        "kind": "Blog post:",
+        "title": "The Great Icelandic Baking Show"
+      },
+      {
+        "href": "/blog/joy-baking-soda/",
+        "kind": "Blog post:",
+        "title": "The Joy of (Baking) Soda"
+      }
+    ],
+    "no_results": false,
+    "nothing_searched": false,
+    "status": 200
+  },
+  "bread": {
+    "items": [
+      {
+        "href": "/breads/bagel/",
+        "kind": "Bread",
+        "title": "Bagel"
+      },
+      {
+        "href": "/breads/black-bread/",
+        "kind": "Bread",
+        "title": "Black bread"
+      },
+      {
+        "href": "/blog/bread-circuses/",
+        "kind": "Blog post:",
+        "title": "Bread and Circuses"
+      },
+      {
+        "href": "/blog/icelandic-baking/",
+        "kind": "Blog post:",
+        "title": "The Great Icelandic Baking Show"
+      },
+      {
+        "href": "/blog/joy-baking-soda/",
+        "kind": "Blog post:",
+        "title": "The Joy of (Baking) Soda"
+      },
+      {
+        "href": "/blog/sliced-bread/",
+        "kind": "Blog post:",
+        "title": "The Greatest Thing Since Sliced Bread"
+      }
+    ],
+    "no_results": false,
+    "nothing_searched": false,
+    "status": 200
+  },
+  "cake": {
+    "items": [
+      {
+        "href": "/locations/new-york/",
+        "kind": "Location:",
+        "title": "Hof"
+      },
+      {
+        "href": "/locations/reykjavik/",
+        "kind": "Location:",
+        "title": "Reykjavik"
+      },
+      {
+        "href": "/locations/london/",
+        "kind": "Location:",
+        "title": "Vik"
+      },
+      {
+        "href": "/locations/wellington/",
+        "kind": "Location:",
+        "title": "Selfoss"
+      },
+      {
+        "href": "/locations/hofn/",
+        "kind": "Location:",
+        "title": "Höfn"
+      },
+      {
+        "href": "/locations/akranes/",
+        "kind": "Location:",
+        "title": "Akranes"
+      },
+      {
+        "href": "/blog/sliced-bread/",
+        "kind": "Blog post:",
+        "title": "The Greatest Thing Since Sliced Bread"
+      },
+      {
+        "href": "/blog/desserts-benefits/",
+        "kind": "Blog post:",
+        "title": "Desserts with Benefits"
+      }
+    ],
+    "no_results": false,
+    "nothing_searched": false,
+    "status": 200
+  },
+  "icelandic": {
+    "items": [
+      {
+        "href": "/blog/icelandic-baking/",
+        "kind": "Blog post:",
+        "title": "The Great Icelandic Baking Show"
+      }
+    ],
+    "no_results": false,
+    "nothing_searched": false,
+    "status": 200
+  },
+  "sweet": {
+    "items": [
+      {
+        "href": "/locations/new-york/",
+        "kind": "Location:",
+        "title": "Hof"
+      },
+      {
+        "href": "/locations/reykjavik/",
+        "kind": "Location:",
+        "title": "Reykjavik"
+      },
+      {
+        "href": "/locations/london/",
+        "kind": "Location:",
+        "title": "Vik"
+      },
+      {
+        "href": "/locations/wellington/",
+        "kind": "Location:",
+        "title": "Selfoss"
+      },
+      {
+        "href": "/locations/hofn/",
+        "kind": "Location:",
+        "title": "Höfn"
+      },
+      {
+        "href": "/locations/akranes/",
+        "kind": "Location:",
+        "title": "Akranes"
+      }
+    ],
+    "no_results": false,
+    "nothing_searched": false,
+    "status": 200
+  },
+  "the": {
+    "items": [
+      {
+        "href": "/blog/wild-yeast/",
+        "kind": "Blog post:",
+        "title": "Tracking Wild Yeast"
+      },
+      {
+        "href": "/blog/bread-circuses/",
+        "kind": "Blog post:",
+        "title": "Bread and Circuses"
+      },
+      {
+        "href": "/blog/icelandic-baking/",
+        "kind": "Blog post:",
+        "title": "The Great Icelandic Baking Show"
+      },
+      {
+        "href": "/blog/joy-baking-soda/",
+        "kind": "Blog post:",
+        "title": "The Joy of (Baking) Soda"
+      },
+      {
+        "href": "/blog/sliced-bread/",
+        "kind": "Blog post:",
+        "title": "The Greatest Thing Since Sliced Bread"
+      },
+      {
+        "href": "/blog/desserts-benefits/",
+        "kind": "Blog post:",
+        "title": "Desserts with Benefits"
+      }
+    ],
+    "no_results": false,
+    "nothing_searched": false,
+    "status": 200
+  },
+  "yeast": {
+    "items": [
+      {
+        "href": "/blog/wild-yeast/",
+        "kind": "Blog post:",
+        "title": "Tracking Wild Yeast"
+      }
+    ],
+    "no_results": false,
+    "nothing_searched": false,
+    "status": 200
+  },
+  "zzzz": {
+    "items": [],
+    "no_results": true,
+    "nothing_searched": false,
+    "status": 200
+  }
+}

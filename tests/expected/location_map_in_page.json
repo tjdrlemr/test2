@@ -1,0 +1,32 @@
+{
+  "/locations/akranes/": {
+    "has_key_param": true,
+    "map_div": true,
+    "maps_script": true
+  },
+  "/locations/hofn/": {
+    "has_key_param": true,
+    "map_div": true,
+    "maps_script": true
+  },
+  "/locations/london/": {
+    "has_key_param": true,
+    "map_div": true,
+    "maps_script": true
+  },
+  "/locations/new-york/": {
+    "has_key_param": true,
+    "map_div": true,
+    "maps_script": true
+  },
+  "/locations/reykjavik/": {
+    "has_key_param": true,
+    "map_div": true,
+    "maps_script": true
+  },
+  "/locations/wellington/": {
+    "has_key_param": true,
+    "map_div": true,
+    "maps_script": true
+  }
+}

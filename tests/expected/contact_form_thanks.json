@@ -1,0 +1,22 @@
+{
+  "emails_sent": 1,
+  "form_fields": [
+    "body",
+    "purpose",
+    "subject",
+    "your_email",
+    "your_name"
+  ],
+  "h1": "Contact Us",
+  "purposes": [
+    "Comment",
+    "Question",
+    "Feedback"
+  ],
+  "status": 200,
+  "submissions_added": 1,
+  "thanks_text": [
+    "Thanks!",
+    "We've received your message and will get back to you shortly."
+  ]
+}
